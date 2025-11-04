@@ -1,0 +1,39 @@
+form{
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid #480000; 
+    border-radius: 8px;
+    background-color: rgb(172, 172, 172);  
+}
+form div{
+    margin-bottom: 15px;
+}
+label{
+    display:block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input[type="text"],input[type="email"],textarea,select{
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #000000;
+    border-radius: 4px;
+}
+button[type="submit"]{
+    padding: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button[type="submit"]:hover{
+    background-color: #eabfbf;
+}
+.circle-image{
+    width: 150px;        /* ความกว้างของรูป */
+    height: 150px;       /* ความสูงเท่ากันเพื่อให้เป็นวงกลม */
+    border-radius: 50%;  /* ทำให้เป็นวงกลม */
+    object-fit: cover;   /* ครอบภาพให้พอดีกับกรอบ */
+    border: 3px solid #ddd; /* เส้นขอบบาง ๆ เพื่อให้ดูชัดขึ้น */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* เงาอ่อน ๆ เพิ่มมิติ */
+
+}
